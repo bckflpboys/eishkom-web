@@ -1,0 +1,974 @@
+{
+ "format": "taste-look/1",
+ "kind": "software",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 7800,
+   "firstBytes": 948308,
+   "samples": 229,
+   "shape": {
+    "type": [
+     106,
+     560,
+     94,
+     -15
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "bands": [
+     83,
+     980,
+     1622,
+     2842,
+     3601,
+     4557,
+     5100,
+     6008,
+     6656,
+     7404,
+     8081
+    ],
+    "menu": [
+     [
+      11,
+      2,
+      10,
+      5
+     ],
+     [
+      35,
+      2,
+      6,
+      5
+     ],
+     [
+      42,
+      2,
+      4,
+      5
+     ],
+     [
+      46,
+      2,
+      7,
+      5
+     ],
+     [
+      53,
+      2,
+      6,
+      5
+     ],
+     [
+      60,
+      2,
+      6,
+      5
+     ],
+     [
+      78,
+      2,
+      11,
+      5
+     ]
+    ],
+    "heading": [
+     11,
+     16,
+     76,
+     22
+    ],
+    "media": [
+     11,
+     54,
+     79,
+     46
+    ],
+    "action": [
+     60,
+     42,
+     17,
+     6
+    ],
+    "rhythm": [
+     100,
+     71,
+     136,
+     84,
+     106,
+     60
+    ],
+    "tones": [
+     28,
+     27,
+     28,
+     29,
+     28,
+     28,
+     28,
+     25,
+     25,
+     25,
+     29,
+     30,
+     30,
+     29,
+     22,
+     22,
+     22,
+     28,
+     28,
+     30,
+     21,
+     22,
+     18,
+     28
+    ],
+    "accent": 2
+   },
+   "controls": 29,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Computed colors give 1.57:1 against the nearest solid surface. Inspect actual pixels, aim for 3:1."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(2)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(10) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "busy-opening",
+     "where": "page",
+     "what": "27 visible text groups up front. Group the offer. Move controls to the demo."
+    }
+   ],
+   "counts": {
+    "contrast": 1,
+    "eyebrow": 9,
+    "ordinal": 13,
+    "mono-label": 2,
+    "triplet": 4,
+    "busy-opening": 1
+   },
+   "inspectMs": 2443,
+   "image": "desktop.jpg",
+   "frames": [
+    0,
+    433,
+    866,
+    1300,
+    1733,
+    2166,
+    2599,
+    3032,
+    3465,
+    3899,
+    4332,
+    4765,
+    5198,
+    5631,
+    6064,
+    6498,
+    6931,
+    7367,
+    7800
+   ],
+   "elapsedMs": 6320
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 13296,
+   "firstBytes": 125591,
+   "samples": 217,
+   "shape": {
+    "type": [
+     45,
+     560,
+     97,
+     -15
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "bands": [
+     73,
+     1523,
+     2754,
+     4975,
+     5889,
+     7254,
+     8227,
+     9633,
+     10713,
+     11628,
+     12903
+    ],
+    "heading": [
+     5,
+     13,
+     91,
+     10
+    ],
+    "media": null,
+    "action": [
+     5,
+     38,
+     91,
+     6
+    ],
+    "rhythm": [
+     172,
+     146,
+     263,
+     108,
+     162,
+     115
+    ]
+   },
+   "controls": 24,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Computed colors give 1.57:1 against the nearest solid surface. Inspect actual pixels, aim for 3:1."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(2)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(10) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "scattered-copy",
+     "where": "#main > section:nth-of-type(1)",
+     "what": "10 small text groups spread across the opening. Use one paragraph by the title. Move labels to the next view."
+    }
+   ],
+   "counts": {
+    "contrast": 1,
+    "eyebrow": 9,
+    "ordinal": 13,
+    "mono-label": 2,
+    "triplet": 3,
+    "scattered-copy": 1
+   },
+   "inspectMs": 1845,
+   "image": "phone.jpg",
+   "frames": [
+    0,
+    1209,
+    2417,
+    3626,
+    4835,
+    6044,
+    7252,
+    8461,
+    9670,
+    10879,
+    12087,
+    13296
+   ],
+   "elapsedMs": 3791
+  },
+  {
+   "height": 768,
+   "width": 1024,
+   "reduced": false,
+   "scroll": 9805,
+   "firstBytes": 927278,
+   "samples": 228,
+   "shape": {
+    "type": [
+     75,
+     560,
+     94,
+     -15
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "menu": [
+     [
+      2,
+      3,
+      14,
+      6
+     ],
+     [
+      37,
+      2,
+      8,
+      6
+     ],
+     [
+      46,
+      2,
+      6,
+      6
+     ],
+     [
+      52,
+      2,
+      10,
+      6
+     ],
+     [
+      63,
+      2,
+      8,
+      6
+     ],
+     [
+      72,
+      2,
+      8,
+      6
+     ],
+     [
+      82,
+      2,
+      15,
+      6
+     ]
+    ],
+    "heading": [
+     2,
+     17,
+     95,
+     18
+    ],
+    "media": [
+     2,
+     52,
+     95,
+     54
+    ],
+    "action": [
+     56,
+     39,
+     24,
+     7
+    ],
+    "rhythm": [
+     102,
+     108,
+     226,
+     89,
+     177,
+     64
+    ]
+   },
+   "controls": 29,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Computed colors give 1.57:1 against the nearest solid surface. Inspect actual pixels, aim for 3:1."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(2)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(10) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "busy-opening",
+     "where": "page",
+     "what": "25 visible text groups up front. Group the offer. Move controls to the demo."
+    }
+   ],
+   "counts": {
+    "contrast": 1,
+    "eyebrow": 9,
+    "ordinal": 13,
+    "mono-label": 2,
+    "triplet": 4,
+    "busy-opening": 1
+   },
+   "inspectMs": 1958,
+   "image": "1024x768.jpg",
+   "elapsedMs": 2020
+  },
+  {
+   "height": 1024,
+   "width": 768,
+   "reduced": false,
+   "scroll": 10029,
+   "firstBytes": 927276,
+   "samples": 223,
+   "shape": {
+    "type": [
+     62,
+     560,
+     94,
+     -15
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "heading": [
+     3,
+     12,
+     94,
+     11
+    ],
+    "media": [
+     3,
+     43,
+     94,
+     41
+    ],
+    "action": [
+     3,
+     34,
+     32,
+     5
+    ],
+    "rhythm": [
+     81,
+     85,
+     174,
+     87,
+     130,
+     63
+    ]
+   },
+   "controls": 24,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Computed colors give 1.57:1 against the nearest solid surface. Inspect actual pixels, aim for 3:1."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(2)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(10) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "scattered-copy",
+     "where": "#main > section:nth-of-type(1)",
+     "what": "20 small text groups spread across the opening. Use one paragraph by the title. Move labels to the next view."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "contrast": 1,
+    "eyebrow": 9,
+    "ordinal": 13,
+    "mono-label": 2,
+    "triplet": 4,
+    "scattered-copy": 1,
+    "image-text": 1
+   },
+   "inspectMs": 1882,
+   "image": "768x1024.jpg",
+   "elapsedMs": 1949
+  },
+  {
+   "height": 720,
+   "width": 320,
+   "reduced": true,
+   "scroll": 13907,
+   "firstBytes": 927276,
+   "samples": 237,
+   "shape": {
+    "type": [
+     45,
+     560,
+     97,
+     -15
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "heading": [
+     6,
+     15,
+     89,
+     18
+    ],
+    "media": null,
+    "action": [
+     6,
+     54,
+     89,
+     8
+    ],
+    "rhythm": [
+     219,
+     183,
+     317,
+     130,
+     201,
+     135
+    ]
+   },
+   "controls": 24,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Computed colors give 1.57:1 against the nearest solid surface. Inspect actual pixels, aim for 3:1."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(2)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#main > section:nth-of-type(10) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    }
+   ],
+   "counts": {
+    "contrast": 1,
+    "headline": 1,
+    "eyebrow": 9,
+    "ordinal": 13,
+    "mono-label": 2,
+    "triplet": 3
+   },
+   "inspectMs": 1783,
+   "image": "320x720.jpg",
+   "reflow": [
+    {
+     "standard": 16,
+     "root": 16,
+     "extra": 0
+    },
+    {
+     "standard": 20,
+     "root": 20,
+     "extra": 0
+    },
+    {
+     "standard": 32,
+     "root": 32,
+     "extra": 0
+    }
+   ],
+   "elapsedMs": 2020
+  }
+ ],
+ "readyMs": 844,
+ "sampledMs": 16945,
+ "elapsedMs": 17839,
+ "page": "page.jpg",
+ "overview": "overview.jpg"
+}

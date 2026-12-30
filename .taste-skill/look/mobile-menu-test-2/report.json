@@ -1,0 +1,185 @@
+{
+ "format": "taste-look/1",
+ "kind": "software",
+ "views": [
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 55704,
+   "firstBytes": 155076,
+   "assetBytes": 155076,
+   "samples": 3,
+   "shape": {
+    "heading": null,
+    "media": [
+     2,
+     3,
+     96,
+     98
+    ],
+    "action": [
+     2,
+     3,
+     96,
+     100
+    ],
+    "rhythm": [
+     575,
+     539,
+     925,
+     341,
+     883,
+     823
+    ]
+   },
+   "controls": 30,
+   "findings": [
+    {
+     "level": "review",
+     "code": "touch",
+     "where": "div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(1)",
+     "what": "Check tap area and spacing."
+    },
+    {
+     "level": "review",
+     "code": "touch",
+     "where": "div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(2)",
+     "what": "Check tap area and spacing."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "main:nth-of-type(1) > section:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "main:nth-of-type(1) > section:nth-of-type(10) > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "fix",
+     "code": "task",
+     "where": "step 1 (tap)",
+     "what": "No visible target. Check the selector and responsive state."
+    },
+    {
+     "level": "review",
+     "code": "motion",
+     "where": "task",
+     "what": "No visible change captured. Check the action and the target."
+    }
+   ],
+   "counts": {
+    "touch": 2,
+    "serif": 10,
+    "eyebrow": 9,
+    "ordinal": 13,
+    "triplet": 3
+   },
+   "inspectMs": 413,
+   "image": "390x844.jpg",
+   "frames": [
+    0
+   ],
+   "motion": {
+    "range": "task",
+    "start": 0,
+    "end": 0,
+    "frames": 0
+   },
+   "task": {
+    "steps": 10,
+    "completed": 0,
+    "checkpoints": []
+   },
+   "elapsedMs": 3455
+  }
+ ],
+ "readyMs": 790,
+ "sampledMs": 4791,
+ "elapsedMs": 5896,
+ "taskSheets": [
+  "story.jpg"
+ ]
+}

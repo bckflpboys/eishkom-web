@@ -1,0 +1,293 @@
+{
+ "format": "taste-look/1",
+ "kind": "software",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 2986,
+   "firstBytes": 925513,
+   "samples": 135,
+   "shape": {
+    "type": [
+     80,
+     700,
+     98,
+     -35
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "menu": [
+     [
+      11,
+      2,
+      10,
+      5
+     ],
+     [
+      35,
+      2,
+      6,
+      5
+     ],
+     [
+      42,
+      2,
+      4,
+      5
+     ],
+     [
+      46,
+      2,
+      7,
+      5
+     ],
+     [
+      53,
+      2,
+      6,
+      5
+     ],
+     [
+      60,
+      2,
+      6,
+      5
+     ],
+     [
+      78,
+      2,
+      11,
+      5
+     ]
+    ],
+    "heading": [
+     11,
+     25,
+     41,
+     9
+    ],
+    "media": null,
+    "action": [
+     11,
+     48,
+     14,
+     6
+    ],
+    "rhythm": [
+     56,
+     29,
+     267,
+     33
+    ],
+    "tones": [
+     29,
+     30,
+     30,
+     30,
+     29,
+     28,
+     28,
+     26,
+     27,
+     30,
+     31,
+     30,
+     27,
+     22,
+     23,
+     23,
+     23,
+     28,
+     27,
+     24,
+     23,
+     23,
+     23,
+     28
+    ],
+    "accent": 2
+   },
+   "controls": 23,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 1.81:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "contrast": 1,
+    "eyebrow": 5,
+    "mono-label": 1,
+    "image-text": 2
+   },
+   "inspectMs": 1782,
+   "image": "desktop.jpg",
+   "frames": [
+    0,
+    597,
+    1194,
+    1792,
+    2389,
+    2986
+   ],
+   "elapsedMs": 2864
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 5361,
+   "firstBytes": 115351,
+   "samples": 126,
+   "shape": {
+    "type": [
+     46,
+     700,
+     98,
+     -35
+    ],
+    "heading": [
+     5,
+     24,
+     4,
+     16
+    ],
+    "media": null,
+    "action": [
+     5,
+     2,
+     36,
+     5
+    ],
+    "rhythm": [
+     144,
+     54,
+     384,
+     45
+    ]
+   },
+   "controls": 18,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 1.81:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h1:nth-of-type(1)",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "thin-column",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+     "what": "Very narrow paragraph. Give it more width or move the copy below the pair."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    }
+   ],
+   "counts": {
+    "contrast": 1,
+    "headline": 1,
+    "eyebrow": 4,
+    "thin-column": 1,
+    "mono-label": 1
+   },
+   "inspectMs": 1464,
+   "image": "phone.jpg",
+   "frames": [
+    0,
+    1072,
+    2144,
+    3217,
+    4289,
+    5361
+   ],
+   "elapsedMs": 2470
+  }
+ ],
+ "readyMs": 857,
+ "sampledMs": 6192,
+ "elapsedMs": 6636,
+ "overview": "overview.jpg"
+}

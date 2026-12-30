@@ -1,0 +1,220 @@
+{
+ "format": "taste-look/1",
+ "kind": "site",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 122,
+   "firstBytes": 875947,
+   "samples": 32,
+   "shape": {
+    "type": [
+     82,
+     700,
+     98,
+     -35
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "menu": [
+     [
+      11,
+      2,
+      10,
+      5
+     ],
+     [
+      35,
+      2,
+      6,
+      5
+     ],
+     [
+      42,
+      2,
+      4,
+      5
+     ],
+     [
+      46,
+      2,
+      7,
+      5
+     ],
+     [
+      53,
+      2,
+      6,
+      5
+     ],
+     [
+      60,
+      2,
+      6,
+      5
+     ],
+     [
+      78,
+      2,
+      11,
+      5
+     ]
+    ],
+    "heading": [
+     52,
+     29,
+     37,
+     18
+    ],
+    "media": null,
+    "action": [
+     11,
+     85,
+     27,
+     4
+    ],
+    "rhythm": [
+     69
+    ],
+    "tones": [
+     29,
+     30,
+     30,
+     30,
+     28,
+     28,
+     30,
+     29,
+     30,
+     24,
+     25,
+     30,
+     30,
+     30,
+     30,
+     29,
+     30,
+     30,
+     10,
+     9,
+     9,
+     9,
+     11,
+     9
+    ],
+    "accent": null
+   },
+   "controls": 19,
+   "findings": [
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "fix",
+     "code": "resource",
+     "where": "browser",
+     "what": "Document returned HTTP 404. Check the network panel."
+    }
+   ],
+   "counts": {
+    "eyebrow": 1,
+    "mono-label": 1
+   },
+   "inspectMs": 1922,
+   "image": "desktop.jpg",
+   "frames": [
+    0,
+    122
+   ],
+   "elapsedMs": 2247
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 774,
+   "firstBytes": 65691,
+   "samples": 26,
+   "shape": {
+    "type": [
+     47,
+     700,
+     98,
+     -35
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "heading": [
+     5,
+     21,
+     91,
+     11
+    ],
+    "media": null,
+    "action": [
+     5,
+     44,
+     91,
+     6
+    ],
+    "rhythm": [
+     85
+    ]
+   },
+   "controls": 14,
+   "findings": [
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "fix",
+     "code": "resource",
+     "where": "browser",
+     "what": "Document returned HTTP 404. Check the network panel."
+    }
+   ],
+   "counts": {
+    "eyebrow": 1,
+    "mono-label": 1
+   },
+   "inspectMs": 652,
+   "image": "phone.jpg",
+   "frames": [
+    0,
+    387,
+    774
+   ],
+   "elapsedMs": 1185
+  }
+ ],
+ "readyMs": 812,
+ "sampledMs": 4245,
+ "elapsedMs": 5244,
+ "overview": "overview.jpg"
+}

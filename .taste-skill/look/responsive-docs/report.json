@@ -1,0 +1,414 @@
+{
+ "format": "taste-look/1",
+ "kind": "software",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 4615,
+   "firstBytes": 940304,
+   "samples": 188,
+   "shape": {
+    "type": [
+     80,
+     700,
+     98,
+     -35
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "menu": [
+     [
+      11,
+      2,
+      10,
+      5
+     ],
+     [
+      35,
+      2,
+      6,
+      5
+     ],
+     [
+      42,
+      2,
+      4,
+      5
+     ],
+     [
+      46,
+      2,
+      7,
+      5
+     ],
+     [
+      53,
+      2,
+      6,
+      5
+     ],
+     [
+      60,
+      2,
+      6,
+      5
+     ],
+     [
+      78,
+      2,
+      11,
+      5
+     ]
+    ],
+    "heading": [
+     11,
+     25,
+     54,
+     9
+    ],
+    "media": null,
+    "action": [
+     21,
+     45,
+     11,
+     6
+    ],
+    "rhythm": [
+     53,
+     516
+    ],
+    "tones": [
+     29,
+     30,
+     30,
+     30,
+     28,
+     28,
+     28,
+     26,
+     27,
+     29,
+     30,
+     30,
+     30,
+     30,
+     29,
+     30,
+     30,
+     30,
+     29,
+     30,
+     29,
+     27,
+     29,
+     30
+    ],
+    "accent": 2
+   },
+   "controls": 32,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+     "what": "Computed colors give 4.12:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 1.57:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 4.17:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "#main > section:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "#overview > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "#quickstart > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "#models > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "#quickstart > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "#quickstart > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "#quickstart > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#quickstart > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#safety > div:nth-of-type(1)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    }
+   ],
+   "counts": {
+    "contrast": 3,
+    "eyebrow": 9,
+    "ordinal": 3,
+    "mono-label": 1,
+    "triplet": 2
+   },
+   "inspectMs": 1558,
+   "image": "desktop.jpg",
+   "frames": [
+    0,
+    659,
+    1319,
+    1978,
+    2637,
+    3296,
+    3956,
+    4615
+   ],
+   "elapsedMs": 3071
+  },
+  {
+   "height": 849,
+   "width": 390,
+   "reduced": false,
+   "scroll": 8061,
+   "firstBytes": 121259,
+   "samples": 180,
+   "shape": {
+    "type": [
+     46,
+     700,
+     98,
+     -35
+    ],
+    "fill": [
+     255,
+     196,
+     0
+    ],
+    "menu": [
+     [
+      9,
+      77,
+      31,
+      4
+     ],
+     [
+      40,
+      77,
+      27,
+      4
+     ],
+     [
+      9,
+      81,
+      31,
+      4
+     ],
+     [
+      41,
+      81,
+      34,
+      4
+     ],
+     [
+      9,
+      86,
+      29,
+      4
+     ],
+     [
+      38,
+      86,
+      38,
+      4
+     ],
+     [
+      9,
+      90,
+      35,
+      4
+     ],
+     [
+      45,
+      90,
+      23,
+      4
+     ]
+    ],
+    "heading": [
+     5,
+     19,
+     90,
+     11
+    ],
+    "media": null,
+    "action": [
+     5,
+     45,
+     90,
+     6
+    ],
+    "rhythm": [
+     56,
+     887
+    ]
+   },
+   "controls": 27,
+   "findings": [
+    {
+     "level": "fix",
+     "code": "viewport",
+     "where": "page",
+     "what": "Layout is 392px at 390px. Check the viewport meta tag and fixed widths."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+     "what": "Computed colors give 4.12:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 1.57:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 4.17:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "#main > section:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "#overview > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "#quickstart > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "#models > span:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "#quickstart > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "#quickstart > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "ordinal",
+     "where": "#quickstart > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+     "what": "Drop decorative section numbers."
+    },
+    {
+     "level": "review",
+     "code": "mono-label",
+     "where": "div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1) > small:nth-of-type(1)",
+     "what": "Replace uppercase mono labels with normal text."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#quickstart > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#safety > div:nth-of-type(1)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    }
+   ],
+   "counts": {
+    "viewport": 1,
+    "contrast": 3,
+    "eyebrow": 9,
+    "ordinal": 3,
+    "mono-label": 1,
+    "triplet": 2
+   },
+   "inspectMs": 702,
+   "image": "phone.jpg",
+   "frames": [
+    0,
+    1612,
+    3224,
+    4837,
+    6449,
+    8056
+   ],
+   "elapsedMs": 1536
+  }
+ ],
+ "readyMs": 862,
+ "sampledMs": 5469,
+ "elapsedMs": 6257,
+ "overview": "overview.jpg"
+}

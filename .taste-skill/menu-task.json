@@ -1,0 +1,12 @@
+[
+  ["tap", ".mobile-menu summary"],
+  ["see", ".mobile-menu[open] .mobile-panel", "Products"],
+  ["key", "Tab"],
+  ["see", ".mobile-panel a:focus", "Products"],
+  ["key", "Shift+Tab"],
+  ["see", ".mobile-menu summary:focus"],
+  ["key", "Enter"],
+  ["see", ".mobile-menu:not([open]) summary"],
+  ["key", "Enter"],
+  ["see", ".mobile-menu[open] .mobile-panel", "Request Stage 1 access"]
+]

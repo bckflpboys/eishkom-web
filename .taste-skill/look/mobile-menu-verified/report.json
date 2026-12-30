@@ -1,0 +1,114 @@
+{
+ "format": "taste-look/1",
+ "kind": "software",
+ "views": [
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 101761,
+   "assetBytes": 101761,
+   "samples": 5,
+   "shape": {
+    "type": [
+     47,
+     700,
+     98,
+     -35
+    ],
+    "heading": [
+     0,
+     9,
+     100,
+     5
+    ],
+    "media": null,
+    "action": [
+     5,
+     2,
+     23,
+     5
+    ],
+    "rhythm": []
+   },
+   "controls": 3,
+   "findings": [
+    {
+     "level": "review",
+     "code": "placeholder",
+     "where": "header:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+     "what": "Check the link. Use a button for a local action."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#main > h1:nth-of-type(1)",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    }
+   ],
+   "counts": {
+    "placeholder": 1,
+    "serif": 1
+   },
+   "inspectMs": 337,
+   "image": "390x844.jpg",
+   "frames": [
+    0
+   ],
+   "motion": {
+    "range": "task",
+    "start": 0,
+    "end": 0,
+    "frames": 12,
+    "file": "390x844.webp",
+    "elapsedMs": 1764,
+    "samples": [
+     [
+      0,
+      0
+     ],
+     [
+      364,
+      0
+     ],
+     [
+      830,
+      0
+     ],
+     [
+      1130,
+      0
+     ],
+     [
+      1447,
+      0
+     ],
+     [
+      1764,
+      0
+     ]
+    ]
+   },
+   "task": {
+    "steps": 10,
+    "completed": 10,
+    "checkpoints": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   "elapsedMs": 2609
+  }
+ ],
+ "readyMs": 842,
+ "sampledMs": 4054,
+ "elapsedMs": 5385,
+ "motionSheet": "motion.jpg",
+ "taskSheets": [
+  "story.jpg"
+ ]
+}
